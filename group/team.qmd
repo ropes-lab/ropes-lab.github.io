@@ -1,0 +1,50 @@
+---
+title: "Team"
+listing:
+  - id: pi
+    contents: people.yml
+    include:
+      status: pi
+    template: ../_templates/people.ejs
+    sort: false
+  - id: current
+    contents: people.yml
+    include:
+      status: current
+    template: ../_templates/people-groups.ejs   # grouped by level: PhD Students, Research Assistants, ...
+    sort: false
+  - id: alumni
+    contents: people.yml
+    include:
+      status: alumni
+    template: ../_templates/alumni.ejs
+    sort: false
+  - id: alumni-other
+    contents: people.yml
+    include:
+      status: alumni-other
+    template: ../_templates/alumni-inline.ejs
+    sort: false
+---
+
+<!-- Edit people in group/people.yml. Photos go in group/photos/. -->
+
+## Principal Investigator
+
+::: {#pi}
+:::
+
+## Current members
+
+::: {#current}
+:::
+
+## Alumni
+
+::: {#alumni}
+:::
+
+### Undergraduate & visiting alumni {.alumni-sub}
+
+::: {#alumni-other}
+:::

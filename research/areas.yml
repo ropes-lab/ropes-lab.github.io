@@ -1,0 +1,40 @@
+# Research areas shown as illustrated cards in the Research intro.
+# Edit text here; colors are hex codes; icons are SVG files in research/areas/.
+# `key` is the short name projects use in `areas: [...]` to get this area's tag.
+# `link` is optional: the card then shows "Read more →" and links there.
+# `card` is optional: on the home page, clicking anywhere else on the card goes there.
+# `group` puts cards under a shared label; cards with the same group must be next to each other.
+
+- title: "Methods & Algorithms"
+  key: methods
+  group: "Core research"
+  text: "Advancing optimization, learning, and AI methods for complex engineering systems."
+  color: "#6a4c9c"
+  icon: areas/methods.svg
+  link: methods.qmd
+  card: index.qmd           # whole card → main Research page
+
+- title: "Energy Systems Modeling"
+  key: energy
+  group: "Core research"
+  text: "Modeling power and energy infrastructure and assessing electricity markets and regulation."
+  color: "#2f5f9e"
+  icon: areas/energy.svg
+  link: energy.qmd
+  card: index.qmd
+
+- title: "Policy & Industry Engagement"
+  key: engagement
+  group: "Engagement"
+  text: "Working with regulators, utilities, and industry to bring our research into practice."
+  color: "#a07a1f"
+  icon: areas/policy.svg
+  link: ../engagement.qmd
+
+- title: "Education"
+  key: education
+  group: "Engagement"
+  text: "Training the next generation through courses, workshops, summer schools, and open tools."
+  color: "#3c7a45"
+  icon: areas/education.svg
+  link: ../education.qmd

@@ -1,0 +1,42 @@
+---
+title: "Opportunities"
+---
+
+We are always interested in hearing from motivated people who enjoy working on
+**power and energy systems** with tools from **optimization, machine learning, and AI**.
+
+## Prospective PhD students
+
+<!-- Expectations meter: set level to none | low | moderate | good | high, and edit the text. -->
+::: {.expectations level="low"}
+[Management-of-expectations meter]{.label} Current chance of a funded PhD position for Fall 2027: []{.meter} **low**
+:::
+
+All PhD students are admitted through the
+[ISE graduate program](https://ise.rutgers.edu/admissions-graduate), so please
+always apply to the department and mention Prof. Robert Mieth in your statement.
+
+You are welcome to reach out to [Robert](group/robert.qmd) before applying to
+connect. A concise email that outlines your relevant experience and research
+interests is ideal; there is no need to send transcripts or test scores.
+
+## Postdocs
+
+There are currently no funded postdoc positions in the group. However, we are
+always happy to connect with researchers who bring their own funding, and
+[Robert](group/robert.qmd) is glad to support applications for independent
+fellowships. Please get in touch with a short note on your background and
+ideas.
+
+## Undergraduate and MS students
+
+Research projects are occasionally available. Taking one of our
+[courses](education.qmd) is a good first step. If you are interested in
+research with the group, feel free to reach out to [Robert](group/robert.qmd).
+
+## Visitors
+
+We are always open to hosting visitors to build on shared interests and
+complementary skills. If you are a student or researcher interested in visiting
+Rutgers and working with the group, feel free to reach out to
+[Robert](group/robert.qmd).

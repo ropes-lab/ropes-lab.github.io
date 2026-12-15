@@ -1,0 +1,41 @@
+---
+title: "Research"
+listing:
+  - id: areas
+    contents: areas.yml
+    include:
+      group: "Core research"     # the two research areas; all four cards are on the home page
+    template: ../_templates/areas.ejs
+    template-params:
+      groups: false              # one row, without the "Core research" / "Engagement" labels
+    sort: false
+  - id: highlights
+    contents: projects           # one .qmd file per card in research/projects/
+    template: ../_templates/card.ejs
+    sort: "order"
+    fields: [title, description, image, icon, areas, papers, link, page, order, highlight]
+---
+
+::: {.link-row}
+[<i class="bi bi-google-scholar"></i> Google Scholar](https://scholar.google.de/citations?user=xF6QXAUAAAAJ&hl=en)
+[<i class="bi bi-github"></i> GitHub](https://github.com/ropes-lab)
+:::
+
+::: {#areas}
+:::
+
+
+The goal of our research is to **develop the mathematical models and computational tools that help create cleaner, more reliable, and more affordable power and energy systems**, even as these systems grow more complex. 
+A central paradigm of our research is the recognition that power systems are a combination of physical infrastructure (wires, generators, transformers, solar panels, etc.) *and* institutions (markets, regulatory frameworks, business models, etc.).
+
+New decision-support tools are needed for every aspect of current and future power systems.
+Notably, the power grid is overwhelmingly complex (consider that each outlet of each US home is technically connected through a continuous electrical connection), is the backbone of our economy (what doesn’t depend on electricity?), and is undergoing fundamental transformations. 
+New technologies completely change how electricity is produced, consumed, and stored, while the increasing interdependence of electricity and other sectors of the economy changes what we require from the grid. At the same time, advances in computing, data science, and artificial intelligence create entirely new possibilities for how we model, plan, and operate these systems.
+
+Our research explores this intersection. We develop new methods for decision-making in complex, stochastic, and large-scale power systems and use quantitative models to investigate their technological, economic, and institutional design.
+
+
+## Research highlights
+
+::: {#highlights}
+:::

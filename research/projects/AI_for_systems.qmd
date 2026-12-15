@@ -1,0 +1,10 @@
+---
+title: "AI for engineered systems"
+description: "Investigating how AI agents and foundation models can interact with mathematical models and computational algorithms to solve complex engineering problems and provide reliable, verifiable decision support."
+areas: [methods, industry]
+icon: icons/ai_systems.svg       # small logo next to the title (optional)
+order: 3
+image: false
+page: false
+papers: []
+---

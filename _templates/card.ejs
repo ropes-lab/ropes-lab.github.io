@@ -1,0 +1,57 @@
+<%
+// Research highlight cards: neutral, full width, with small area tags.
+// Used on the Research page (all cards) and on each area page, which passes
+// `template-params: {area: methods}` to show only cards tagged with that area.
+//
+// Tags projects can use in `areas: [...]`: the research areas (keep in sync with research/areas.yml)
+// plus policy/industry, which both point to the Policy & Industry Engagement page.
+const AREAS = {
+  methods:   { label: "Methods",   color: "#6a4c9c", page: "methods.qmd" },
+  energy:    { label: "Energy",    color: "#2f5f9e", page: "energy.qmd" },
+  policy:    { label: "Policy",    color: "#a07a1f", page: "../engagement.qmd" },
+  industry:  { label: "Industry",  color: "#a07a1f", page: "../engagement.qmd" },
+  education: { label: "Education", color: "#3c7a45", page: "../education.qmd" },
+};
+// Paper links: each paper has `text` plus any of `arxiv`, `doi`, `git`, `docs`, `url`.
+const arxivUrl = v => /^https?:/.test(v) ? v : "https://arxiv.org/abs/" + v;
+const doiUrl   = v => /^https?:/.test(v) ? v : "https://doi.org/" + v;
+const tp = (typeof templateParams !== "undefined" && templateParams) || {};
+// Paths are written for pages in research/. A page elsewhere passes
+// `template-params: {base: "research/"}` to fix them up.
+const tp0 = (typeof templateParams !== "undefined" && templateParams) || {};
+const rel = p => /^(https?:|mailto:|\/)/.test(p) ? p : ((tp0.base || "") + p).replace(/^[^\/.]+\/\.\.\//, "");
+const iconSrc = v => rel("projects/" + v);
+const list = v => Array.isArray(v) ? v : (v ? [v] : []);
+const shown = items.filter(it => tp.area
+  ? list(it.areas).some(a => list(tp.area).includes(a))   // `area` may be one tag or a list
+  : !(it.highlight === false || it.highlight === "false"));
+%>
+<div class="hl-list">
+<% if (!shown.length) { %><p class="hl-empty">More coming soon.</p><% } %>
+<% for (const item of shown) {
+const hasPage = !(item.page === false || item.page === "false");
+const href = item.link || (hasPage ? item.path : null); %>
+<div class="hl-card<%= item.image ? " has-image" : "" %>" <%= metadataAttrs(item) %>>
+<div class="hl-body">
+<div class="hl-head">
+<% if (item.icon) { %><img class="hl-icon" src="<%- iconSrc(item.icon) %>" alt=""><% } %>
+<div class="hl-head-text">
+<div class="hl-areas"><% for (const a of list(item.areas)) { const A = AREAS[a]; if (!A) continue; %><a class="area-tag" style="--c: <%= A.color %>" href="<%- rel(A.page) %>"><%= A.label %></a><% } %></div>
+<h3 class="hl-title anchored"><% if (href) { %><a href="<%- href %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></h3>
+</div>
+</div>
+<p class="hl-desc"><%= item.description %></p>
+<% if (item.papers && item.papers.length) { %>
+<div class="project-papers-label">Selected research products</div>
+<ul class="project-papers">
+<% for (const p of item.papers) { %>
+<li><span class="paper-text"><%= p.text %></span><% if (p.arxiv) { %> <a class="paper-tag" href="<%- arxivUrl(p.arxiv) %>">arXiv</a><% } %><% if (p.doi) { %> <a class="paper-tag" href="<%- doiUrl(p.doi) %>">DOI</a><% } %><% if (p.git) { %> <a class="paper-tag" href="<%- p.git %>">code</a><% } %><% if (p.docs) { %> <a class="paper-tag" href="<%- p.docs %>">docs</a><% } %><% if (p.url) { %> <a class="paper-tag" href="<%- p.url %>">link</a><% } %></li>
+<% } %>
+</ul>
+<% } %>
+<% if (href) { %><a class="hl-more" href="<%- href %>">Project page →</a><% } %>
+</div>
+<% if (item.image) { %><div class="hl-sketch"><img src="<%- item.image %>" alt=""></div><% } %>
+</div>
+<% } %>
+</div>

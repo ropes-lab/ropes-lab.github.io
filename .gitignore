@@ -1,0 +1,18 @@
+# Built site and Quarto cache: GitHub Actions rebuilds these
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# Internal maintenance notes (kept locally only)
+_README_internal.md
+
+# Local tool settings (Claude preview setup)
+.claude/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

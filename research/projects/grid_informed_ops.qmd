@@ -1,0 +1,14 @@
+---
+title: "Grid-informed operations"
+description: "Using grid and market conditions to guide how energy assets are operated and maintained, creating value for asset owners and the power system alike."
+areas: [energy]
+icon: icons/grid_informed_ops.svg       # small logo next to the title (optional)
+order: 2
+image: false
+page: false
+papers:
+  - text: "From Market Signals to Maintenance Decisions: Grid-Informed Maintenance Optimization in Offshore Wind Farms"
+    arxiv: "2610.28167"
+  - text: "Strategic and Grid-Aware Maintenance Planning of Offshore Wind Farms"
+    arxiv: "2609.00651"
+---

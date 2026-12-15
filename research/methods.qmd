@@ -1,0 +1,26 @@
+---
+title: "Methods & Algorithms"
+listing:
+  - id: highlights
+    contents: projects
+    template: ../_templates/card.ejs
+    template-params:
+      area: methods               # show the cards tagged `areas: [..., methods, ...]`
+    sort: "order"
+    fields: [title, description, image, icon, areas, papers, link, page, order, highlight]
+---
+
+[← All research](index.qmd){.back-link}
+
+::: {.area-intro style="--c: #6a4c9c"}
+![](areas/methods.svg){.area-intro-icon}
+
+Many of the decision problems we encounter in energy systems are characterized by complex physical relationships, high-dimensional uncertainty, and large decision spaces. We develop computational methods that integrate mathematical optimization, statistical learning, and AI to address these challenges.
+
+We are particularly interested in how knowledge of physical systems can inform learning algorithms, how learned models can inform optimization, and how both can be integrated into computational tools that produce reliable and interpretable decisions.
+:::
+
+## Research highlights
+
+::: {#highlights}
+:::

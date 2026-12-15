@@ -1,0 +1,3 @@
+# Applies to every project page in this folder.
+filters:
+  - ../../_filters/project-page.lua

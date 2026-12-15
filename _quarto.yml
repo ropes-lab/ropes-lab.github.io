@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "ROPES Lab"
+  site-url: "https://ropes-lab.github.io"   # GitHub Pages address (repo: github.com/ropes-lab/ropes-lab.github.io)
+  page-navigation: false
+  navbar:
+    logo: images/logo/ropes_logo.svg
+    logo-alt: "ROPES Lab"
+    title: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research/index.qmd
+        text: Research
+      - text: Group
+        menu:
+          - href: group/robert.qmd
+            text: About Robert
+          - href: group/team.qmd
+            text: Team
+      - href: education.qmd
+        text: Education
+      - href: engagement.qmd
+        text: Engagement
+      - href: opportunities.qmd
+        text: Opportunities
+    right:
+      - icon: google-scholar        # custom icon, drawn in styles.scss
+        text: Google Scholar
+        href: https://scholar.google.de/citations?user=xF6QXAUAAAAJ&hl=en
+      - icon: github
+        text: GitHub
+        href: https://github.com/ropes-lab
+  page-footer:
+    left: |
+      <a href="https://ise.rutgers.edu"><img class="footer-rutgers" src="/images/logo/rutgers_ise.svg" alt="Rutgers–New Brunswick, School of Engineering, Department of Industrial and Systems Engineering"></a>
+    right: "© 2026 ROPES Lab · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    grid:
+      body-width: 820px
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

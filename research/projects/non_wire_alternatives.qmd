@@ -1,0 +1,13 @@
+---
+title: "Integrated Planning with Non-Wire Alternatives"
+description: "Advancing the assessment and integration of advanced transmission technologies in close collaboration with the New Jersey Board of Public Utilities."
+areas: [energy, policy]
+icon: icons/non_wire.svg       # small logo next to the title (optional)
+order: 1
+image: false
+page: false
+papers:
+  - text: "ConductorRating.jl: thermal ratings of overhead conductors following IEEE Std 738"
+    docs: https://dmoored4.github.io/ConductorRating.jl/stable/
+    git: https://github.com/dmoored4/ConductorRating.jl
+---

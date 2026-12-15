@@ -1,0 +1,68 @@
+---
+title: "Robert Mieth"
+subtitle: "Assistant Professor · Principal Investigator"
+image: photos/robert.jpg
+about:
+  template: trestles
+  image-width: 13em
+  links:
+    - text: Google Scholar
+      href: https://scholar.google.de/citations?user=xF6QXAUAAAAJ&hl=en
+    - icon: github
+      text: GitHub
+      href: https://github.com/ropes-lab
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/robert-mieth-8476aa164/
+    - icon: envelope
+      text: Email
+      href: mailto:robert.mieth@rutgers.edu
+    # - text: CV
+    #   href: robert_mieth_cv.pdf
+---
+
+Robert Mieth is an Assistant Professor in the
+[Industrial and Systems Engineering Department at Rutgers University](https://ise.rutgers.edu/).
+He is the founder and PI of the *Reliability, Operation, and Planning of Power and Energy Systems* (ROPES) Lab.
+Before joining Rutgers in fall 2023, Robert was a **Leopoldina Postdoctoral Fellow** in the
+Electrical and Computer Engineering Department at **Princeton University**.
+From 2021 to 2022 he was a Postdoc in the Department of Electrical and Computer Engineering of
+**New York University's Tandon School of Engineering** as part of the ARPA-E funded PERFORM project.
+Robert received the Doctorate in Engineering (Dr.-Ing.) degree from the **Technical University of Berlin** in coordination with NYU
+where he was a visiting researcher from 2017 through 2020.
+His research and academic trajectory have been supported by prestigious fellowships including the
+German National Academic Foundation, the Rainer Lemoine-Foundation, and the German Academy of Sciences (Leopoldina).
+Robert's research interests include stochastic optimization, machine learning, and data analysis for
+renewable-dominant power systems and electricity markets.
+
+*"Mieth" is pronounced like "meet", as in "nice to meet you".*
+
+## Appointments
+
+- **Assistant Professor**, Industrial and Systems Engineering, Rutgers University · *2023–present*
+- **Leopoldina Postdoctoral Fellow**, Electrical and Computer Engineering, Princeton University · *2022–2023*
+- **Postdoctoral Researcher**, Electrical and Computer Engineering, NYU Tandon · *2021–2022*
+- **Visiting Researcher**, NYU · *2017–2020*
+
+## Education
+
+- **PhD, Electrical Engineering** (Dr.-Ing.), Technical University of Berlin, Germany · *2021*, summa cum laude
+- **M.Sc., Electrical Engineering**, Technical University of Berlin · *2017*
+- **M.Sc., Industrial Engineering**, Technical University of Berlin · *2017*
+- **B.Sc., Industrial Engineering**, Technical University of Berlin · *2013*
+
+## Affiliations
+
+- [Rutgers Climate and Energy Institute](https://rcei.rutgers.edu/)
+- [Rutgers Offshore Wind Collaborative](https://osw.rutgers.edu/)
+- [Center for Urban Policy Research](https://cupr.rutgers.edu/builtenvironment/)
+- [Command, Control, and Interoperability Center for Advanced Data Analysis (CCICADA)](https://ccicada.org/)
+
+## Contact
+
+Robert Mieth\
+Department of Industrial & Systems Engineering\
+School of Engineering, Rutgers University\
+96 Frelinghuysen Road\
+CoRE Building, Room 201\
+Piscataway, NJ 08854

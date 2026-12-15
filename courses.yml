@@ -1,0 +1,57 @@
+# All courses, in the order they should appear.
+#
+#   current:    true  -> shown as a full course block under "Current courses"
+#               false -> hidden from the current section (keep the entry for reuse!)
+#   past_terms: e.g. "F24, F25" -> also listed under "Previous courses"; leave out if never taught
+#
+# To re-activate a course: set current: true and update term / schedule / links.
+
+- title: "Energy Markets and Data Analytics"
+  code: "14:540:559"
+  current: true
+  term: "Spring 2027"
+  links:
+    - text: "Course website"
+      url: https://ropes-lab.github.io/emda/
+  past_terms: "S24"
+  past_link:
+    text: "Course Overview"
+    url: http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2024/08/flyer_spring24.pdf
+
+- title: "Deterministic Models in Operations Research"
+  code: "14:540:311"
+  current: true
+  term: "Spring 2027"
+  description: >
+    Revised syllabus under construction.
+  past_terms: "S26"
+  past_link:
+    text: "Syllabus"
+    url: http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/01/540_311_det_models_spring26_syllabus-1.pdf
+
+- title: "Energy Systems Modeling and Optimization"
+  code: "14:540:487 / 550"
+  current: false            # taught Fall 2024–2026; hidden for now, block kept for reuse
+  term: "Fall 2026"
+  schedule: "T H 2-3:20pm, SERC-209"
+  links:
+    - text: "Syllabus 487:01 (in-person)"
+      url: http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/08/esmo_fall26_in-person.pdf
+    - text: "Syllabus 550:90 (online)"
+      url: http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/08/esmo_fall26_online.pdf
+  description: >
+    This course provides students with the knowledge and skills to perform analysis
+    and planning tasks for energy systems. It covers aspects of the high-interest
+    topics of renewable energy and energy economics. The course centers around
+    mathematical and computational tools for the analysis and optimal planning of
+    electric energy systems. Students will be guided through hands-on
+    implementation of these tools. This course is designed for advanced
+    undergraduate students with prior knowledge of the fundamentals of optimization
+    (14:540:311 “Det. Models” or similar). It is also useful for MS students who are
+    interested in work or research in the energy domain.
+  # shown in "Previous courses"
+  past_code: "14:540:487"
+  past_terms: "F24, F25, F26"
+  past_link:
+    text: "Course Overview"
+    url: http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2025/08/syllabus_fall25.pdf

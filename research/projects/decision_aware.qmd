@@ -1,0 +1,16 @@
+---
+title: "Decision-aware machine learning"
+description: "Developing generative models, uncertainty representations, and learning algorithms that are informed by the physics of the underlying system and the decisions they support."
+areas: [methods]
+icon: icons/decision_aware.svg       # small logo next to the title (optional)
+order: 2
+image: false
+page: false
+papers:
+  - text: "Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation"
+    arxiv: "2604.14410"
+  - text: "Value-Oriented Forecast Combinations for Unit Commitment"
+    arxiv: "2503.13677"
+  - text: "A Physics-Informed Machine Learning for Electricity Markets: A NYISO Case Study"
+    arxiv: "2304.00062"
+---

@@ -1,0 +1,33 @@
+<%
+// Current members, grouped by `level` in this order. Groups with nobody in them are skipped.
+// Levels with the same heading share one group. To rename a group or change the order, edit GROUPS. A person whose level isn't listed goes under "Other members".
+const GROUPS = [
+  ["phd",       "PhD Students"],
+  ["postdoc",   "Student Researchers"],
+  ["ms",        "Student Researchers"],
+  ["ra",        "Student Researchers"],
+  ["undergrad", "Student Researchers"],
+];
+const sections = [];
+for (const [lvl, heading] of GROUPS) {
+  let s = sections.find(x => x.heading === heading);
+  if (!s) { s = { heading, people: [] }; sections.push(s); }
+  s.people.push(...items.filter(p => p.level === lvl));
+}
+const known = GROUPS.map(g => g[0]);
+sections.push({ heading: "Other members", people: items.filter(p => !known.includes(p.level)) });
+%>
+<% for (const s of sections.filter(x => x.people.length)) { %>
+<h3 class="team-group"><%= s.heading %></h3>
+<div class="people-grid">
+<% for (const p of s.people) {
+const initials = (p.title || "").split(/\s+/).map(w => w[0]).join("").slice(0, 2); %>
+<div class="person" <%= metadataAttrs(p) %>>
+<% if (p.path) { %><a class="avatar-link" href="<%- p.path %>"><% } %><% if (p.image) { %><img class="avatar" src="<%- p.image %>" alt="<%= p.title %>"><% } else { %><div class="avatar"><%= initials %></div><% } %><% if (p.path) { %></a><% } %>
+<div class="name"><% if (p.path) { %><a href="<%- p.path %>"><%= p.title %></a><% } else { %><%= p.title %><% } %></div>
+<div class="role"><%= p.role %></div>
+<% if (p.note) { %><div class="note"><%= p.note %></div><% } %>
+</div>
+<% } %>
+</div>
+<% } %>

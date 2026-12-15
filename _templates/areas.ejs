@@ -1,0 +1,36 @@
+<%
+// Paths in research/areas.yml are relative to the Research page.
+// A page elsewhere passes `template-params: {base: "research/"}` to fix them up.
+const base = (typeof templateParams !== "undefined" && templateParams && templateParams.base) || "";
+const rel = p => /^(https?:|mailto:|\/)/.test(p) ? p : (base + p).replace(/^[^\/.]+\/\.\.\//, "");
+// Collect consecutive cards with the same `group` under one label.
+// The Research page passes `template-params: {groups: false}` to skip the labels.
+const tpg = (typeof templateParams !== "undefined" && templateParams) || {};
+const noGroups = tpg.groups === false || tpg.groups === "false";
+// The home page passes `template-params: {cardlinks: true}` so a card's `card` link covers the whole card.
+const cardLinks = tpg.cardlinks === true || tpg.cardlinks === "true";
+const groups = [];
+for (const item of items) {
+  const g = noGroups ? "" : (item.group || "");
+  if (!groups.length || groups[groups.length - 1].name !== g) groups.push({ name: g, items: [] });
+  groups[groups.length - 1].items.push(item);
+}
+%>
+<div class="areas">
+<% for (const grp of groups) { %>
+<div class="area-group" style="--n: <%= grp.items.length %>">
+<% if (grp.name) { %><div class="area-group-label"><%= grp.name %></div><% } %>
+<div class="area-group-cards">
+<% for (const item of grp.items) { %>
+<div class="area" style="--c: <%= item.color %>" <%= metadataAttrs(item) %>>
+<% if (cardLinks && item.card) { %><a class="area-cardlink" href="<%- rel(item.card) %>" aria-label="<%= item.title %>"></a><% } %>
+<div class="area-title"><%= item.title %></div>
+<div class="area-text"><%= item.text %></div>
+<img class="area-icon" src="<%- rel(item.icon) %>" alt="">
+<% if (item.link) { %><a class="area-more" href="<%- rel(item.link) %>">Read more →</a><% } %>
+</div>
+<% } %>
+</div>
+</div>
+<% } %>
+</div>

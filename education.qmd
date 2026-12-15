@@ -1,0 +1,31 @@
+---
+title: "Education"
+listing:
+  - id: current-courses
+    contents: courses.yml
+    template: _templates/course-current.ejs
+    sort: false
+  - id: past-courses
+    contents: courses.yml
+    template: _templates/course-past.ejs
+    sort: false
+---
+
+<!-- Courses live in courses.yml: set `current: true/false` to show/hide a course block. -->
+
+Some of our courses are part of the
+[**Rutgers Clean Energy Certificate**](https://rcei.rutgers.edu/about/programs/clean-energy-fellowship-certificate/clean-energy-certificate/).
+
+## Current courses
+
+::: {#current-courses}
+:::
+
+## Previous courses
+
+::: {#past-courses}
+:::
+
+## Resources
+
+- Power system and electricity markets modeling library: [LINK](https://mieth-robert.github.io/power_models_gurobi/intro.html)

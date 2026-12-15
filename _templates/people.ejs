@@ -1,0 +1,11 @@
+<div class="people-grid">
+<% for (const p of items) { 
+const initials = (p.title || "").split(/\s+/).map(w => w[0]).join("").slice(0, 2); %>
+<div class="person" <%= metadataAttrs(p) %>>
+<% if (p.path) { %><a class="avatar-link" href="<%- p.path %>"><% } %><% if (p.image) { %><img class="avatar" src="<%- p.image %>" alt="<%= p.title %>"><% } else { %><div class="avatar"><%= initials %></div><% } %><% if (p.path) { %></a><% } %>
+<div class="name"><% if (p.path) { %><a href="<%- p.path %>"><%= p.title %></a><% } else { %><%= p.title %><% } %></div>
+<div class="role"><%= p.role %></div>
+<% if (p.note) { %><div class="note"><%= p.note %></div><% } %>
+</div>
+<% } %>
+</div>

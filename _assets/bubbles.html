@@ -1,0 +1,72 @@
+<script>
+// Packs .bubble elements into a random, non-overlapping cloud.
+// Bubble size comes from data-level; edit SIZES to change the mix.
+// data-seed on .bubble-cloud fixes the layout; set it to "random" to reshuffle on every visit.
+(function () {
+  const SIZES = { pi: 1.5, postdoc: 0.76, phd: 0.74, icon: 0.64, ms: 0.52, ra: 0.52, undergrad: 0.44 };
+  const DEFAULT = 0.56, GAP = 0.05, STRETCH = 1.25; // STRETCH > 1 makes the cloud wider than tall
+
+  document.querySelectorAll(".bubble-cloud").forEach(cloud => {
+    let seed = cloud.dataset.seed === "random" ? (Math.random() * 2 ** 32) >>> 0 : (+cloud.dataset.seed || 1);
+    const rand = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
+
+    const nodes = [...cloud.querySelectorAll(".bubble")]
+      .map(el => ({ el, r: SIZES[el.dataset.level] ?? DEFAULT }))
+      .sort((a, b) => b.r - a.r);                       // largest (PI) first, at the center
+    for (let i = nodes.length - 1; i > 1; i--) {         // shuffle the rest so sizes mix
+      const j = 1 + Math.floor(rand() * i);
+      [nodes[i], nodes[j]] = [nodes[j], nodes[i]];
+    }
+
+    const placed = [];
+    nodes.forEach((n, k) => {
+      if (k === 0) { n.x = 0; n.y = 0; placed.push(n); return; }
+      let best = null;
+      for (let range = 2; !best; range += 1) {
+        for (let t = 0; t < 300; t++) {
+          const a = rand() * 2 * Math.PI, d = Math.sqrt(rand()) * range;
+          const x = Math.cos(a) * d * STRETCH, y = Math.sin(a) * d;
+          if (placed.every(p => Math.hypot(p.x - x, p.y - y) >= p.r + n.r + GAP)) {
+            const score = Math.hypot(x / STRETCH, y) + rand() * 0.5;  // pull inward, with jitter
+            if (!best || score < best.s) best = { x, y, s: score };
+          }
+        }
+      }
+      n.x = best.x; n.y = best.y; placed.push(n);
+    });
+
+    const minX = Math.min(...placed.map(n => n.x - n.r)), maxX = Math.max(...placed.map(n => n.x + n.r));
+    const minY = Math.min(...placed.map(n => n.y - n.r)), maxY = Math.max(...placed.map(n => n.y + n.r));
+    const W = maxX - minX, H = maxY - minY;
+    cloud.style.aspectRatio = `${W} / ${H}`;
+    placed.forEach((n, i) => {
+      Object.assign(n.el.style, {
+        left: `${(n.x - n.r - minX) / W * 100}%`,
+        top: `${(n.y - n.r - minY) / H * 100}%`,
+        width: `${2 * n.r / W * 100}%`,
+        animationDelay: `${i * 40}ms`,
+      });
+    });
+    cloud.classList.add("ready");
+
+    // Hover label ("PI: Name"), drawn outside the bubbles so it isn't clipped
+    const tip = document.createElement("div");
+    tip.className = "bubble-tip";
+    cloud.appendChild(tip);
+    const show = el => {
+      tip.textContent = el.dataset.tip;
+      tip.style.left = `${el.offsetLeft + el.offsetWidth / 2}px`;
+      tip.style.top = `${el.offsetTop}px`;
+      tip.classList.add("on");
+    };
+    const hide = () => tip.classList.remove("on");
+    nodes.forEach(({ el }) => {
+      if (!el.dataset.tip) return;
+      el.addEventListener("mouseenter", () => show(el));
+      el.addEventListener("focus", () => show(el));
+      el.addEventListener("mouseleave", hide);
+      el.addEventListener("blur", hide);
+    });
+  });
+})();
+</script>

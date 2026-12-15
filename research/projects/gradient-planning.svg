@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 126" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="12" fill="none">
+  <!-- colors: track lavender #8a7fb5, ink #4a4d53, muted #8b8f96
+       solid grey arrows = forward (decisions -> outcomes); dashed lavender = gradients -->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1 L9,5 L1,9" stroke="#8b8f96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1 L9,5 L1,9" stroke="#8a7fb5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- labels -->
+  <text x="69"  y="13" text-anchor="middle" fill="#4a4d53">investments</text>
+  <text x="185" y="13" text-anchor="middle" fill="#4a4d53">scenarios</text>
+  <text x="303" y="13" text-anchor="middle" fill="#4a4d53">operations</text>
+
+  <!-- investments: grid (top) + policy (bottom) -->
+  <g transform="translate(8 0)">
+    <rect x="16" y="20" width="90" height="80" rx="6" fill="#fff" stroke="#c9c3de"/>
+    <path d="M22 60 H100" stroke="#e3e0ee" stroke-width="1"/>
+    <!-- grid: transmission tower -->
+    <g transform="translate(25 0)" stroke="#8a7fb5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 54 L36 27 L42 54"/>
+      <path d="M27 33 H45 M29.5 40 H42.5 M31.6 47 H40.4"/>
+      <path d="M32 47 L40.4 40 M40 47 L31.6 40"/>
+      <path d="M27 33 V36.5 M45 33 V36.5 M29.5 40 V43.5 M42.5 40 V43.5"/>
+    </g>
+    <!-- policy: scales -->
+    <g transform="translate(25 0)" stroke="#8a7fb5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36 69 V92 M30 93 H42 M25 73 H47"/>
+      <path d="M25 73 L21.5 82 M25 73 L28.5 82 M47 73 L43.5 82 M47 73 L50.5 82"/>
+      <path d="M21 82 Q25 87 29 82 Z M43 82 Q47 87 51 82 Z"/>
+    </g>
+    <circle cx="61" cy="68.5" r="1.6" fill="#8a7fb5"/>
+  </g>
+
+  <!-- scenarios (load curves) -->
+  <g transform="translate(2 0)">
+    <rect x="138" y="34" width="90" height="52" rx="6" fill="#fff" stroke="#c9c3de"/>
+    <path d="M146 54 C156 40, 164 42, 174 49 S192 59, 202 44 S214 39, 220 42" stroke="#8a7fb5" stroke-width="1.2" opacity="0.3"/>
+    <path d="M146 60 C156 46, 164 46, 174 55 S192 65, 202 50 S214 43, 220 48" stroke="#8a7fb5" stroke-width="1.6"/>
+    <path d="M146 67 C156 56, 164 54, 174 62 S192 71, 202 58 S214 53, 220 56" stroke="#8a7fb5" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- operations (network) -->
+  <g transform="translate(-2 0)">
+    <rect x="260" y="34" width="90" height="52" rx="6" fill="#fff" stroke="#c9c3de"/>
+    <path d="M282 50 L306 45 L332 55 L322 76 L292 74 Z M306 45 L292 74 M306 45 L322 76" stroke="#8b8f96" stroke-width="1.2"/>
+    <g fill="#fff" stroke="#8a7fb5" stroke-width="1.6">
+      <circle cx="282" cy="50" r="3.4"/><circle cx="306" cy="45" r="3.4"/><circle cx="332" cy="55" r="3.4"/>
+      <circle cx="322" cy="76" r="3.4"/><circle cx="292" cy="74" r="3.4"/>
+    </g>
+  </g>
+
+  <!-- forward -->
+  <path d="M117 60 H136" stroke="#8b8f96" stroke-width="1.4" marker-end="url(#a)"/>
+  <path d="M233 60 H254" stroke="#8b8f96" stroke-width="1.4" marker-end="url(#a)"/>
+
+  <!-- gradients: down from operations, back under the row, up a rail on the left,
+       then one branch into grid and one into policy -->
+  <path d="M303 89 V108 Q303 114 297 114 H14 Q8 114 8 108 V46 Q8 40 14 40" stroke="#8a7fb5" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <path d="M13 40 H21" stroke="#8a7fb5" stroke-width="1.4" marker-end="url(#g)"/>
+  <path d="M8 80 H21" stroke="#8a7fb5" stroke-width="1.4" marker-end="url(#g)"/>
+  <rect x="169" y="106" width="32" height="16" fill="#fff"/>
+  <text x="185" y="118" text-anchor="middle" fill="#8a7fb5" font-size="13">∇</text>
+</svg>

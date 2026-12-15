@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- descending a curve along its gradient -->
+  <defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 L9 5 L1 9" stroke="#6a4c9c" stroke-width="2"/></marker></defs>
+  <path d="M6 12 C12 42 36 42 42 12" stroke="#6a4c9c"/>
+  <path d="M14 29.5 L20.5 34" stroke="#6a4c9c" marker-end="url(#a)"/>
+  <circle cx="11.5" cy="26.4" r="2.6" fill="#6a4c9c" stroke="none"/>
+  <path d="M31 6 H41 L36 14.5 Z" fill="#ece5f6" stroke="#6a4c9c" stroke-width="1.8"/>
+</svg>

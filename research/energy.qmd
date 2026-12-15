@@ -1,0 +1,24 @@
+---
+title: "Energy Systems Modeling"
+listing:
+  - id: highlights
+    contents: projects
+    template: ../_templates/card.ejs
+    template-params:
+      area: energy               # show the cards tagged `areas: [..., energy, ...]`
+    sort: "order"
+    fields: [title, description, image, icon, areas, papers, link, page, order, highlight]
+---
+
+[← All research](index.qmd){.back-link}
+
+::: {.area-intro style="--c: #2f5f9e"}
+![](areas/energy.svg){.area-intro-icon}
+
+The grid is operated with the highest expectations on reliability and efficiency, and electricity markets link its physical feasibility with economic outcomes. We build engineering and economic models to assess how infrastructure, electricity markets, and regulation can keep pace with renewables, flexible resources, and electrification.
+:::
+
+## Research highlights
+
+::: {#highlights}
+:::

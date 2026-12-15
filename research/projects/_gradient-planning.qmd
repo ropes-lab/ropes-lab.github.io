@@ -1,0 +1,14 @@
+---
+draft: true
+title: "Gradient-based methods for power system planning"
+description: "Optimizing grid investments and policy with gradient-based methods that look through detailed models of power system operations and uncertain future demand."
+areas: [methods]
+order: 0
+image: gradient-planning.svg
+page: false               # no project page yet: card shows only the paper links
+papers:
+  - text: "Uncertainty-aware Power System Planning via Gradient Descent"
+    arxiv: "2606.27602"
+  - text: "Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation"
+    arxiv: "2604.14410"
+---

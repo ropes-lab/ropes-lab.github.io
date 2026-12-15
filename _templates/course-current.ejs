@@ -1,0 +1,14 @@
+<% const current = items.filter(c => c.current === true || c.current === "true"); %>
+<% if (!current.length) { %>
+<p class="course-none">No courses this semester.</p>
+<% } %>
+<% for (const c of current) { %>
+<div class="course" <%= metadataAttrs(c) %>>
+<h3 class="anchored"><%= c.code %> – <%= c.title %></h3>
+<div class="course-meta"><%= [c.term, c.schedule].filter(Boolean).join(" · ") %></div>
+<% if (c.links && c.links.length) { %>
+<div class="link-row"><% for (const l of c.links) { %><a href="<%- l.url %>"><%= l.text %></a><% } %></div>
+<% } %>
+<% if (c.description) { %><p><%= c.description %></p><% } %>
+</div>
+<% } %>

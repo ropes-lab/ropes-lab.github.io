@@ -1,0 +1,3 @@
+<p class="alumni-inline">
+<% items.forEach((p, i) => { %><span class="alum" <%= metadataAttrs(p) %>><%= p.title %><% if (p.role) { %> <span class="role">(<%= p.role %>)</span><% } %></span><%= i < items.length - 1 ? " · " : "" %><% }) %>
+</p>

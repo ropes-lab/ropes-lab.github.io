@@ -1,0 +1,5 @@
+<ul class="alumni-list">
+<% for (const p of items) { %>
+<li <%= metadataAttrs(p) %>><span class="name"><% if (p.path) { %><a href="<%- p.path %>"><%= p.title %></a><% } else { %><%= p.title %><% } %></span> <span class="role"><%= p.role %></span><% if (p.note) { %> <span class="note"><%= p.note %></span><% } %></li>
+<% } %>
+</ul>

@@ -1,0 +1,103 @@
+---
+title: "ROPES Lab"
+subtitle: "**PI**: [Robert Mieth](group/robert.qmd)"
+listing:
+  - id: cloud
+    contents: group/people.yml
+    template: _templates/bubbles.ejs
+    sort: false
+  - id: areas
+    contents: research/areas.yml
+    template: _templates/areas.ejs
+    template-params:
+      base: "research/"
+      cardlinks: true            # whole Methods/Energy cards link to Research; "Read more" to their pages
+    sort: false
+resources:
+  - images/logo/ropes_icon*.svg
+include-after-body: _assets/bubbles.html
+---
+
+::: {.hero .column-page-right}
+::: {}
+We develop computational tools and mathematical methods for modern power and energy systems.
+Our research addresses challenges related to decision-making under uncertainty, deep decarbonization, electricity markets, and the reliability and affordability of electric energy supply.
+We aim for work that is mathematically rigorous and useful to the people who build, operate, and regulate infrastructure.
+
+ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**nergy **S**ystems) is part of the Department of [Industrial and Systems Engineering at Rutgers University–New Brunswick](https://ise.rutgers.edu).
+
+<a href="https://ise.rutgers.edu"><img class="dept-logo" src="images/logo/rutgers_ise.svg" alt="Rutgers–New Brunswick, School of Engineering, Department of Industrial and Systems Engineering"></a>
+:::
+
+::: {#cloud .hero-cloud}
+:::
+:::
+
+::: {#areas}
+:::
+
+## News
+
+<!-- Add new items at the top. Format:  - [Mon YYYY]{.date} One-line announcement. -->
+
+::: {.news}
+- [Nov 2026]{.date} **ROPES @INFORMS Annual Meeting 2026**
+  - Robert gave a talk *Generative Models and First-order Methods for Power System Planning Under Uncertainty*
+  - Mehrnoush gave a talk *Uncertainty-Aware Power System Expansion Planning via Gradient Descent*
+  - Gejia gave a talk *Data Models and Optimization for Reliability Aware Power System Operations*
+- [Oct 2026]{.date} New preprint with Rutgers Collaborator Aziz Ezzat, led by Keyi Wang: [From Market Signals to Maintenance Decisions: Grid-Informed Maintenance Optimization in Offshore Wind Farms](https://arxiv.org/abs/2610.28167)
+- [Sep 2026]{.date}
+  - Robert presented his paper [Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation](https://arxiv.org/abs/2604.14410) at the PowerUp Conference
+  - Mehrnoush presented a poster on [Uncertainty-aware Power System Planning via Gradient Descent](https://arxiv.org/abs/2606.27602) at the PowerUp Conference and was selected to give a spotlight talk about the same topic at the [Energy Infrastructure Planning Under Uncertainty Workshop](https://pu26-uncertainty.github.io)
+  - New preprint with Rutgers Collaborator Aziz Ezzat: [Strategic and Grid-Aware Maintenance Planning of Offshore Wind Farms](https://arxiv.org/abs/2609.00651)
+- [Aug 2026]{.date}
+  - Robert shared some insights on data center grid integration at the [NJ Energy Forum](http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/08/15876aad-e4b2-0ea6-b0da-56b098077519.jpg).
+  - Robert contributed to the [ESIG Large Load Task Force report](https://www.esig.energy/working-groups/large-loads/) on the market integration of large electrical loads
+- [Jul 2026]{.date}
+  - New preprint [Uncertainty-aware Power System Planning via Gradient Descent](https://arxiv.org/abs/2606.27602), led by Mehrnoush
+  - Robert gave a talk at IFORS 2026 on *Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation* [[slides](http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/07/IFORS26_mieth_web.pdf)]
+  - New paper in collaboration with Christian von Hirschhausen at TU Berlin (Germany): [Options for Data Center Energy Supply in Europe](https://ieeexplore.ieee.org/abstract/document/11589711/), led by Björn Steigerwald
+- [Jun 2026]{.date} Jinyuan Ouyang joined the lab for a summer research internship.
+- [May 2026]{.date}
+  - **🏆** Mehrnoush received the 2026 Tayfur Altiok Award of the Rutgers ISE Department. Congrats Mehrnoush!
+  - **🏆** Gejia received the 2026 Rutgers ISE Research Award. Congrats Gejia!
+- [Apr 2026]{.date} Our paper [Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation](https://arxiv.org/abs/2604.14410) has been accepted to the 2026 PowerUp Conference
+- [Feb 2026]{.date} **Funding:** ROPES lab received generous funding from RCEI and the [NJ Climate Change Resource Center](https://njclimateresourcecenter.rutgers.edu/projects/a-resiliency-focused-open-source-power-grid-model-for-new-jersey-and-pjm-to-improve-resilient-and-climate-aware-energy-policy-and-planning/) for regional resiliency-focused power grid modeling.
+- [Nov 2024]{.date} Our paper [Managing Risk using Rolling Forecasts in Energy-Limited and Stochastic Energy Systems](https://arxiv.org/abs/2407.13626) has been published in the Proceedings of the [56th North American Power Symposium (NAPS 2024)](https://www.utep.edu/engineering/naps2024/).
+- [Nov 2024]{.date} Gejia presented work on distribution system reliability modeling at the [Rutgers Climate Symposium 2024](https://rcei.rutgers.edu/event/rutgers-climate-symposium-2024/).
+- [Nov 2024]{.date} Robert was happy to give an invited guest lecture on electricity pricing at the Bloustein School of Planning and Public Policy for the course Energy, Sustainability, and Policy.
+- [Oct 2024]{.date} Robert was honored to host and moderate the flash talk session on Wind Power System Integration at the [NAWEA Wind Tech 2024](https://naweawindtech2024.org/) conference.
+- [Oct 2024]{.date} Mehrnoush gave a talk on “Evaluating task-based forecast for power systems with wind energy” and presented a poster on “Data value in distribution system operations” at the [NAWEA Wind Tech 2024.](https://naweawindtech2024.org/)
+- [Oct 2024]{.date} ROPES Lab made an appearance at the 2024 INFORMS Annual Meeting:
+  - Robert gave an invited talk on “Learning context-aware security prescriptions for optimal power flow”.
+  - Mehrnoush gave a talk on “Data value in distribution system operations”.
+  - Gejia gave a talk on “Reliability-Aware Active Distribution System Operations”.
+- [Sep 2024]{.date} Vaibhavi Borra, an undergrad researcher supported by the [Douglass Women in Science and Engineering (WiSE) Project SUPER](https://douglass.rutgers.edu/wise/project-super) presented her research on energy procurement in a future electrified steel industry at the Project Super Symposium.
+- [Aug 2024]{.date} Our paper [Managing Risk using Rolling Forecasts in Energy-Limited and Stochastic Energy Systems](https://arxiv.org/abs/2407.13626) led by Thomas Mortimer was accepted to the [56th North American Power Symposium (NAPS 2024)](https://www.utep.edu/engineering/naps2024/).
+- [Jul 2024]{.date} New preprint: [Managing Risk using Rolling Forecasts in Energy-Limited and Stochastic Energy Systems](https://arxiv.org/abs/2407.13626) led by Thomas Mortimer. We study an exemplary energy-system with limited and stochastic resources to investigate the efficacy of learning a deterministic equivalent for stochastic forecasts that can achieve pre-defined risk and reliability targets, e.g., buffered probability of exceedance.
+- [Jul 2024]{.date} **Funding:** Our proposal for the *[NAWEA / WindTech 2024 Graduate Student Symposium at Rutgers: Wind Energy Workforce Engagement and Training](https://naweawindtech2024.org/gss)* was funded by NSF. Robert is a Co-PI on this interdepartmental proposal.
+- [Jul 2024]{.date} Our paper [Data-Valuation from Data-Driven Optimization](https://ieeexplore.ieee.org/document/10605074) has been published in the IEEE Transactions on Control of Network Systems.
+- [Jul 2024]{.date} Our paper [Prescribed Robustness in Optimal Power Flow](https://www.sciencedirect.com/science/article/pii/S037877962400590X) has been published in *Electric Power Systems Research.*
+- [Jul 2024]{.date} **Funding:** ROPES Lab will contribute to research studying the impact on improved offshore wind simulation and forecasting on PJM grid operations. This is in collaboration with the Rutgers Center for Ocean Observing Leadership.
+- [Jul 2024]{.date} Robert co-chaired the session “Data Valuation from Data-driven Optimization” together with Juan Miguel Morales at [EURO 2024](https://euro2024cph.dk/) in Copenhagen, Denmark. He also gave a talk entitled “Data Value at the Grid Edge” in the same session.
+- [Jun 2024]{.date} **Funding:** ROPES Lab will contribute to a project funded by the NJ Board of Public Utilities on modeling grid-edge flexibility in grid expansion planning models. This is in collaboration with the Edward J. Bloustein School of Planning and Public Policy and the Rutgers Business School.
+- [Jun 2024]{.date} Gejia Zhang presented her poster “Optimizing Active Distribution Grids with Weather- and Decision-Dependent Uncertainty” at the Princeton Workshop on Optimization, Learning, and Control. Robert was happy to serve on the poster competition committee at the same workshop.
+- [Jun 2024]{.date} New preprint: [Data Value in Distribution System Operations](https://arxiv.org/abs/2406.13148) led by Mehrnoush Ghazanfariharandi. We propose a method that internalizes data quality into a decision-making tool for active distribution systems and imputes the value of data sets as a function of their quality.
+- [Jun 2024]{.date} Robert presented our paper [Prescribed Robustness in Optimal Power Flow](https://arxiv.org/pdf/2310.02957) at the XXII Power System Computation Conference ([PSCC 2024](https://pscc2024.fr/)) in Paris, France.
+- [May 2024]{.date} Mehrnoush Ghazanfariharandi was selected for the [Wind Institute Offshore Wind (OSW) Fellowship Program](https://academicaffairs.rutgers.edu/njwind/fellowship-program), sponsored by the [New Jersey Economic Development Authority](https://www.njeda.com/wind-institute-fellowship/). **Congrats!**
+- [May 2024]{.date} Robert talked to *Epicenter NYC —* a local NYC news page — about energy equity and grid transformation ([link to article](https://epicenter-nyc.com/hardest-hit-nyc-communities-left-in-the-dark-longer-after-severe-weather/)). Thanks [Ambar Castillo](https://epicenter-nyc.com/author/ambar-castillo/) for the interesting discussion.
+- [Apr 2024]{.date} Gejia Zhang was selected into the [Rutgers Climate and Energy Institute Student Support Program.](https://rcei.rutgers.edu/resources/student-support-program/) **Congrats!**
+- [Mar 2024]{.date} Our paper [Data-Valuation from Data-Driven Optimization](https://arxiv.org/abs/2305.01775) was accepted for publication in the Transactions on Control of Network Systems.
+- [Mar 2024]{.date} Our paper [Prescribed Robustness in Optimal Power Flow](https://arxiv.org/abs/2310.02957) was accepted to the [2024 Power System Computation Conference](https://pscc2024.fr/).
+- [Mar 2024]{.date} Robert gave a talk at the IEEE CSS Seminar Series at NJIT on “Managing Risk Exposure in Renewable-Dominant Power System Operations and Electricity Markets” (thanks Joshua Taylor for the invitation).
+- [Mar 2024]{.date} Robert chaired a session “Advanced Optimization for Future Power and Energy Systems” (thanks Bartolomeo Stellato for the invitation) at the 2024 IOS Conference.
+- [Mar 2024]{.date} Robert gave a talk “Adaptive Robust Sets for Optimal Power Flow” at the 2024 IOS Conference.
+- [Feb 2024]{.date} ROPES Lab is now affiliated with the [Center for Urban Policy Research](https://cupr.rutgers.edu/builtenvironment/). We will contribute to research efforts on power system resiliency and reliability and AI-driven grid-edge management and control.
+- [Nov 2023]{.date} New preprint: “[Risk-Aware Security-Constrained Unit Commitment](https://arxiv.org/abs/2311.17254)“.
+- [Oct 2023]{.date} Robert gave a talk “Data Value and Interpretability in Data-Driven Power Systems Operations” at the Rutgers ISE Fall Seminar Series (thanks Aziz Ezzat for the invitation) and at the Data and Dynamics Seminar at the University of Arizona (thanks Robert Ferrando for the invitation).
+- [Oct 2023]{.date} Robert became a member of the [Rutgers Offshore Wind Energy Collaborative](https://osw.rutgers.edu/).
+- [Oct 2023]{.date} New preprint with collaborators from Princeton University: [Prescribed Robustness in Optimal Power Flow.](https://arxiv.org/abs/2310.02957)
+- [Oct 2023]{.date} Robert became an inaugural member of the [Rutgers Climate and Energy Institute.](https://rcei.rutgers.edu/)
+- [Sep 2023]{.date} Our paper “[Physics-Informed Machine Learning for Electricity Markets: A NYISO Case Study](https://ieeexplore.ieee.org/document/10258431)“, led by [Robert Ferrando](https://appliedmath.arizona.edu/person/robert-ferrando), has been accepted for publication in the IEEE Transactions on Energy Markets, Policy and Regulation and is now available in early-access.
+- [Sep 2023]{.date} Welcome to ROPES Lab
+:::

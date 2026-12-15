@@ -1,0 +1,606 @@
+/*-- scss:defaults --*/
+// All design decisions live in this file.
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+// --- Research track colors (change these two to recolor everything) ---
+$track-methods: #8a7fb5;   // muted lavender: theory / methods / ML
+$track-energy:  #2f5f9e;   // blue: applied / energy systems (matches the intro card)
+
+// --- Base palette & type ---
+$body-color: #1e2125;
+$text-muted: #6b6f76;
+$link-color: #1d4f91;
+$rutgers-scarlet: #cc0033;  // used only as a thin accent line (Rutgers identity)
+$border-subtle: #e4e5e8;
+
+$font-family-sans-serif: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;  // labels, tags
+$font-family-serif: "Source Serif 4", Georgia, serif;                                   // body text and headings
+$font-family-base: $font-family-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+$font-size-root: 17px;
+$headings-font-weight: 600;
+$line-height-base: 1.6;
+
+$navbar-bg: #ffffff;
+$navbar-fg: $body-color;
+$navbar-hl: $link-color;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+
+// ---------- General ----------
+h1.title { font-weight: 600; letter-spacing: -0.01em; }
+h2 { font-size: 1.35rem; margin-top: 2.2rem; border-bottom: none; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+// Subtle Rutgers hint: thin scarlet line along the very top of every page
+.navbar { border-top: 3px solid $rutgers-scarlet; border-bottom: 1px solid $border-subtle; }
+.navbar-brand .navbar-logo { max-height: 30px; width: auto; }
+@media (max-width: 600px) { .navbar-brand .navbar-logo { max-height: none; max-width: 52vw; } }
+.navbar-brand .navbar-title { font-weight: 600; }
+.nav-footer { border-top: 1px solid $border-subtle; font-size: 0.85rem; align-items: center; }
+.footer-rutgers { height: 34px; width: auto; display: block; margin: 0.3rem 0; }
+.nav-footer-left p { margin: 0; }
+.mono, .date { font-family: $font-family-monospace; }
+
+// ---------- Landing page ----------
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);   // text column stays as wide as before; the cloud takes the rest
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1.4rem;
+  @media (max-width: 760px) { grid-template-columns: 1fr; }
+}
+
+// About Robert page (trestles layout): narrower photo column, and the page reaches into the
+// empty right margin on wide screens so the text column is wider
+.quarto-about-trestles {
+  @media (min-width: 992px) {
+    grid-column: body-content-start / page-end-inset !important;
+    .about-entity { flex: 0 0 30% !important; }
+  }
+}
+
+// Department logo under the "part of the Department" sentence on the home page
+.dept-logo { display: block; height: 44px; width: auto; max-width: 100%; margin: 0.2rem 0 0; }
+
+// Bubble cloud (positions computed by _assets/bubbles.html)
+.bubble-cloud {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.3;
+  @media (max-width: 760px) { max-width: 400px; margin: 0 auto; }
+}
+.bubble {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  opacity: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  transition: scale 0.2s ease;
+}
+.bubble-cloud.ready .bubble { animation: bubble-in 0.5s ease forwards; }
+@keyframes bubble-in {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.person-bubble {
+  background: #eef0f3;
+  border: 2px solid #fff;
+  outline: 1px solid $border-subtle;
+  display: flex; align-items: center; justify-content: center;
+  img { width: 100%; height: 100%; object-fit: cover; }
+  span { font-family: $font-family-monospace; color: $text-muted; font-size: 0.9rem; }
+  &:hover { scale: 1.06; text-decoration: none; }
+}
+.bubble-tip {
+  position: absolute;
+  z-index: 5;
+  transform: translate(-50%, calc(-100% - 6px));
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background: $body-color;
+  color: #fff;
+  font-family: $font-family-monospace;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  &.on { opacity: 0.92; }
+}
+.icon-bubble {
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 84%;   // icon SVGs are cropped tight and centered
+  border: 1px solid $border-subtle;
+  filter: grayscale(1);
+  &:hover { scale: 1.06; }
+}
+.bubble-cloud.ready .icon-bubble { animation-name: icon-in; }
+@keyframes icon-in {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 0.6; transform: scale(1); }
+}
+
+// Two research threads, small and side by side
+.threads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0.5rem 0 1.4rem;
+  @media (max-width: 700px) { grid-template-columns: 1fr; }
+}
+.thread {
+  border-left: 3px solid var(--track);
+  background: var(--track-tint);
+  padding: 0.6rem 1rem 0.2rem;
+  border-radius: 3px;
+  font-size: 0.92rem;
+  .track-label { margin-top: 0; }
+  p { margin-bottom: 0.5rem; }
+}
+
+// News: one continuous list, newest first. Date on the left in mono.
+.news { font-size: 0.93rem; }   // whole News block one step smaller
+.news ul { list-style: none; padding-left: 0; }
+.news li {
+  position: relative;
+  padding: 0.45rem 0 0.45rem 7.5rem;
+  border-bottom: 1px solid $border-subtle;
+  @media (max-width: 600px) { padding-left: 0; }
+}
+// Sub-items inside a news entry
+.news li li {
+  padding: 0.12rem 0 0.12rem 1rem;
+  border-bottom: none;
+  &::before { content: "–"; position: absolute; left: 0; color: $text-muted; }
+}
+.news li ul { margin: 0.25rem 0 0; }
+.news .date {
+  position: absolute; left: 0; top: 0.62rem;
+  color: $text-muted; font-size: 0.82rem;
+  @media (max-width: 600px) { position: static; display: block; }
+}
+
+// ---------- Research tracks ----------
+// neutral defaults (paper tags, lists) for highlight cards and project pages
+:root { --track: #5b616b; --track-tint: #f7f8f9; --track-border: #d9dce1; }
+@mixin track($c) {
+  --track: #{$c};
+  --track-tint: #{mix($c, #fff, 6%)};
+  --track-border: #{mix($c, #fff, 22%)};
+}
+.track-methods { @include track($track-methods); }
+.track-energy  { @include track($track-energy); }
+
+// Section heading: small mono label + colored marker
+.track-label {
+  font-family: $font-family-monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--track);
+  margin: 2.8rem 0 0.1rem;
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 0.6rem; height: 0.6rem;
+    margin-right: 0.5rem;
+    border-radius: 2px;
+    background: var(--track);
+    vertical-align: 0.02rem;
+  }
+}
+.track-section h2 { margin-top: 0.1rem; }
+// "Research highlights" subheading above the project cards in each section
+.track-section h3.highlights-sub {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.7rem;
+}
+
+// Research areas (illustrated cards in the intro, from research/areas.yml)
+.areas {
+  display: flex;
+  gap: 1.2rem;
+  margin: 1.2rem 0 2rem;
+  @media (max-width: 900px) { flex-direction: column; gap: 1rem; }
+}
+// a group of cards under a shared label ("Core research", "Engagement")
+.area-group { flex: var(--n) 1 0; min-width: 0; display: flex; flex-direction: column; }
+.area-group-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: $font-family-monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $text-muted;
+  margin-bottom: 0.5rem;
+  &::after { content: ""; flex: 1; border-top: 1px solid $border-subtle; }
+}
+.area-group-cards {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  gap: 0.7rem;
+  @media (max-width: 480px) { grid-template-columns: 1fr; }
+}
+.area {
+  display: flex;
+  flex-direction: column;
+  padding: 0.85rem 0.85rem 0.6rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--c) 6%, #fff);
+  border: 1px solid color-mix(in srgb, var(--c) 14%, #fff);
+  position: relative;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+// a linked card is clickable as a whole via its "Read more →" link
+.area-more {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--c);
+  text-decoration: none;
+  &::after { content: ""; position: absolute; inset: 0; }
+}
+// home page: the whole card links to `card`, "Read more" sits above it and links to `link`
+.area-cardlink { position: absolute; inset: 0; z-index: 1; }
+.area:has(.area-cardlink) .area-more { position: relative; z-index: 2; &::after { content: none; } }
+.area:has(.area-more):hover {
+  border-color: color-mix(in srgb, var(--c) 40%, #fff);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  .area-more { text-decoration: underline; }
+}
+.area-title { color: var(--c); font-weight: 650; font-size: 0.98rem; line-height: 1.25; margin-bottom: 0.4rem; }
+.area-text { font-size: 0.82rem; line-height: 1.42; color: #3f4247; margin-bottom: 0.6rem; }
+.area > p { margin: auto 0 0; }   // Pandoc wraps the illustration in <p>; pushes it down
+.area-icon { width: auto; max-width: 100%; height: auto; max-height: 105px; display: block; margin: 0.2rem auto 0; }  // keeps cards flat
+
+// Research highlights: neutral full-width cards with area tags (_templates/card.ejs)
+.hl-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));   // 1fr for one card per row
+  gap: 0.7rem;
+  align-items: start;          // cards keep their own height
+  margin: 0.8rem 0 2rem;
+  @media (max-width: 700px) { grid-template-columns: 1fr; }
+}
+.hl-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.7rem 0.9rem 0.55rem;
+  background: #fff;
+  border: 1px solid $border-subtle;
+  border-radius: 8px;
+  transition: box-shadow 0.15s ease;
+  &:hover { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); }
+  &.has-image { flex-direction: column-reverse; }    // picture on top
+  .project-papers { font-size: 0.78rem; margin-bottom: 0.3rem; }
+  .project-papers li { margin: 0.15rem 0; }
+}
+.hl-sketch { margin-bottom: 0.5rem; img { display: block; width: 100%; height: auto; max-height: 110px; object-fit: contain; } }
+.hl-head { display: flex; align-items: center; gap: 0.7rem; }
+.hl-head > p { margin: 0; flex: none; }          // Pandoc wraps the icon in <p>
+.hl-icon { width: 40px; height: 40px; display: block; flex: none; }
+.hl-head-text { min-width: 0; }
+.hl-title {
+  font-size: 0.97rem; font-weight: 600; line-height: 1.3; margin: 0.3rem 0 0.2rem;
+  a { color: $body-color; }
+}
+.hl-desc { font-size: 0.84rem; line-height: 1.42; color: #4a4d53; margin: 0 0 0.4rem; }
+.hl-more { display: inline-block; font-size: 0.78rem; margin: 0.1rem 0 0.1rem; }
+.hl-empty { color: $text-muted; font-style: italic; }
+.hl-areas { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.area-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 9%, #fff);
+  border: 1px solid color-mix(in srgb, var(--c) 22%, #fff);
+  text-decoration: none;
+}
+a.area-tag:hover { background: var(--c); border-color: var(--c); color: #fff; }
+
+// Partner logos on the Engagement page
+.partner-logos {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 1.2rem 2.2rem;
+  margin: 1.4rem 0 1.6rem;
+  a { display: block; line-height: 0; }
+  img { height: 38px; width: auto; }
+  img.seal { height: 58px; }          // round seal needs more height to read at the same size
+  img.njeda { height: 44px; }
+}
+
+// Area page intro (research/methods.qmd etc.)
+.back-link { font-size: 0.85rem; }
+.area-intro {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 1.3rem;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  margin: 1rem 0 2rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--c) 6%, #fff);
+  border: 1px solid color-mix(in srgb, var(--c) 14%, #fff);
+  > p:first-child { grid-row: span 3; margin: 0; }
+  > p { margin: 0; }
+  @media (max-width: 640px) { grid-template-columns: 1fr; }
+}
+.area-intro-icon { width: 100%; height: auto; display: block; }
+
+// Project cards
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;          // cards keep their own height
+  margin: 1.2rem 0 1rem;
+  @media (max-width: 700px) { grid-template-columns: 1fr; }
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.95rem 1.1rem 0.8rem;
+  background: var(--track-tint);
+  border: 1px solid var(--track-border);
+  border-left: 3px solid var(--track);
+  border-radius: 4px;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+  &:hover { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
+}
+.project-sketch {
+  margin: -0.95rem -1.1rem 0.8rem;       // bleed to card edges
+  padding: 0.7rem 0.9rem 0.4rem;
+  background: #fff;
+  border-bottom: 1px solid var(--track-border);
+  border-radius: 4px 4px 0 0;
+  img { display: block; width: 100%; height: auto; max-height: 130px; }
+}
+.project-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  a { color: $body-color; font-weight: inherit; }
+}
+.project-desc { font-size: 0.92rem; color: #4a4d53; margin: 0 0 0.5rem; }
+.project-papers-label {
+  font-family: $font-family-monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--track);
+  margin: 0.1rem 0 0.25rem;
+}
+.project-papers {
+  list-style: none; padding: 0; margin: 0 0 0.5rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  li { margin: 0.25rem 0; padding-left: 0.8rem; position: relative; }
+  li::before { content: "–"; position: absolute; left: 0; color: var(--track); }
+}
+// small link tags behind each paper: arXiv / DOI / code
+.paper-tag {
+  display: inline-block;
+  font-family: $font-family-monospace;
+  font-size: 0.64rem;
+  line-height: 1;
+  padding: 0.18rem 0.35rem 0.16rem;
+  margin-left: 0.15rem;
+  border: 1px solid var(--track-border);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--track);
+  text-decoration: none;
+  vertical-align: 0.08rem;
+  white-space: nowrap;
+  &:hover { background: var(--track); border-color: var(--track); color: #fff; }
+}
+.project-foot {
+  margin-top: auto;            // pins footer to bottom without a fixed height
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--track-border);
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 1rem;
+  font-size: 0.8rem;
+  // pandoc may wrap the footer contents in a <p>
+  > p { display: flex; justify-content: space-between; align-items: baseline;
+        gap: 1rem; width: 100%; margin: 0; }
+}
+.project-tags { font-family: $font-family-monospace; color: $text-muted; }
+.project-more { white-space: nowrap; }
+
+// Individual project page
+.project-page .quarto-title-meta-heading { display: none; }
+
+// ---------- Group ----------
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.4rem 1rem;
+  margin: 1rem 0 2rem;
+}
+.person { text-align: center; font-size: 0.92rem; }
+.person .avatar {
+  width: 110px; height: 110px;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eef0f3;
+  display: flex; align-items: center; justify-content: center;
+  font-family: $font-family-monospace; color: $text-muted; font-size: 1.4rem;
+}
+.person .name, .person .name a { font-weight: 600; }
+.person .role { color: $text-muted; font-size: 0.85rem; }
+.person .note { font-family: $font-family-monospace; color: $text-muted; font-size: 0.75rem; }
+
+// Alumni: compact text list
+.alumni-list {
+  list-style: none; padding: 0; margin: 0.6rem 0 1rem;
+  li { padding: 0.35rem 0; border-bottom: 1px solid $border-subtle; font-size: 0.92rem; }
+  .name { font-weight: 600; }
+  .role { color: $text-muted; margin-left: 0.4rem; }
+  .note { font-family: $font-family-monospace; color: $text-muted; font-size: 0.78rem; margin-left: 0.4rem; }
+  .note::before { content: "· "; }
+}
+
+// Portrait photos: keep faces in frame when cropped to a circle
+.person-bubble img, .person .avatar { object-position: 50% 25%; }
+
+// Small row of outbound links (e.g. top of Research)
+.link-row {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.2rem 0 1.2rem;
+  p { display: contents; }
+  a {
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    padding: 0.22rem 0.65rem;
+    border: 1px solid $border-subtle; border-radius: 999px;
+    font-size: 0.85rem; color: $body-color;
+    &:hover { border-color: $link-color; color: $link-color; text-decoration: none; }
+  }
+}
+
+// Undergraduate & visiting alumni: one flowing line
+h3.team-group {
+  font-size: 1rem; font-weight: 600; color: $text-muted;
+  margin: 1.6rem 0 0.8rem;
+  &:first-of-type { margin-top: 0.6rem; }
+}
+h3.alumni-sub { font-size: 0.95rem; color: $text-muted; margin-top: 0.4rem; }
+.alumni-inline {
+  font-size: 0.88rem; line-height: 1.8;
+  .role { color: $text-muted; font-size: 0.8rem; }
+}
+.avatar-link:hover .avatar { box-shadow: 0 0 0 2px $link-color; }
+.news .date + ul { margin-top: 0; }
+
+// ---------- Education ----------
+.course {
+  border: 1px solid $border-subtle;
+  border-radius: 4px;
+  padding: 0.9rem 1.2rem 0.4rem;
+  margin: 0.8rem 0 0.6rem;
+  h3 { font-size: 1.05rem; margin: 0 0 0.25rem; }
+  .course-meta { margin-bottom: 0.1rem; }
+  .link-row { margin: 0.5rem 0 0.8rem; }
+  p { font-size: 0.95rem; }
+}
+.course-meta, .term {
+  font-family: $font-family-monospace;
+  font-size: 0.8rem;
+  color: $text-muted;
+}
+.term::before { content: "("; }
+.term::after  { content: ")"; }
+.course-past { li { margin: 0.15rem 0; } .term { margin-left: 0.25rem; } }
+.course-none { color: $text-muted; font-style: italic; }
+.quarto-listing-container-custom { padding-bottom: 0; }
+
+// "Management of expectations" meter (Opportunities page)
+.expectations {
+  --fill: 0%; --meter: #b0b4ba;
+  &[data-level="low"]      { --fill: 20%;  --meter: #d08a3c; }
+  &[data-level="moderate"] { --fill: 50%;  --meter: #c9a43a; }
+  &[data-level="good"]     { --fill: 75%;  --meter: #74956a; }
+  &[data-level="high"]     { --fill: 100%; --meter: #4f8a5b; }
+  background: #fbf8f3;
+  border: 1px dashed #e3d8c6;
+  border-radius: 4px;
+  padding: 0.55rem 0.9rem;
+  margin: 0.4rem 0 1rem;
+  font-size: 0.88rem;
+  p { margin: 0; }
+  .label {
+    display: block;
+    font-family: $font-family-monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $text-muted;
+    margin-bottom: 0.15rem;
+  }
+  .meter {
+    display: inline-block;
+    width: 70px; height: 7px;
+    margin: 0 0.35rem 0 0.2rem;
+    vertical-align: 0.1rem;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--meter) var(--fill), #e7e2d9 var(--fill));
+  }
+  strong { color: var(--meter); }
+}
+
+// ---------- Navbar: Google Scholar / GitHub as pill buttons ----------
+// (right-hand menu in _quarto.yml; plain links in the collapsed mobile menu)
+@media (min-width: 992px) {
+  .navbar .navbar-nav.ms-auto {
+    gap: 0.45rem;
+    align-items: center;
+    .nav-link {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      padding: 0.2rem 0.7rem !important;
+      border: 1px solid $border-subtle; border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      &:hover { border-color: $link-color; color: $link-color; }
+    }
+  }
+}
+// narrower laptops: icon-only pills so the menu stays on one line
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .navbar-nav.ms-auto .nav-link {
+    padding: 0.3rem 0.45rem !important;
+    .menu-text {               // hidden visually, still read by screen readers
+      position: absolute; width: 1px; height: 1px; overflow: hidden;
+      clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  }  // tighter spacing between the main menu links so the logo isn't squeezed
+  .navbar .navbar-nav.me-auto .nav-link { padding-left: 0.45rem !important; padding-right: 0.45rem !important; }
+}
+
+// ---------- Google Scholar icon (not in Bootstrap Icons) ----------
+// Used in the navbar as `icon: google-scholar`. Mark from Simple Icons (CC0);
+// drawn with a mask so it takes the same color and hover state as the other icons.
+.bi-google-scholar::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+// ---------- Style: "engineering journal" ----------
+// Serif text like an engineering paper, hairline rules, white cards with a colored top line,
+// and small-caps sans labels. To go back to the earlier look, delete this block and restore
+// Inter in $font-family-base above.
+body, h1, h2, h3, .navbar, .area-title, .hl-title { font-family: $font-family-serif; }
+h1.title { font-weight: 700; letter-spacing: 0; }
+h2 { font-weight: 700; border-bottom: 1px solid $body-color !important; padding-bottom: 0.25rem; }
+.area-group-label, .project-papers-label, .track-label, .news .date, .date, .mono {
+  font-family: $font-family-sans-serif !important;
+  font-variant: small-caps;
+  text-transform: lowercase !important;
+  letter-spacing: 0.06em !important;
+  font-size: 0.82rem !important;
+}
+.area { background: #fff; border-radius: 2px; border: 1px solid #c9ccd1; border-top: 3px solid var(--c); }
+.hl-card { border-radius: 2px; border-color: #c9ccd1; }
+.area-tag, .paper-tag { border-radius: 2px; font-family: $font-family-sans-serif; }
+.link-row a, .navbar .navbar-nav.ms-auto .nav-link { border-radius: 2px !important; }

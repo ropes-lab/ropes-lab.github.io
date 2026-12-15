@@ -1,0 +1,17 @@
+<div class="bubble-cloud" data-seed="7">
+<% const rel = s => /^(https?:|mailto:|\/)/.test(s) ? s : ("group/" + s).replace("group/../", "");
+for (const p of items.filter(p => !String(p.status || "").startsWith("alumni"))) {
+const initials = (p.title || "").split(/\s+/).map(w => w[0]).join("").slice(0, 2);
+const href = p.path ? rel(p.path) : "group/team.qmd";
+const LABELS = { pi: "PI", postdoc: "Postdoc", phd: "PhD Student", ms: "MS Student", ra: "Research Assistant", undergrad: "Undergrad" };
+const tip = (LABELS[p.level] || p.role || "Member") + ": " + p.title; %>
+<a class="bubble person-bubble" data-level="<%= p.level || '' %>" data-tip="<%= tip %>" aria-label="<%= tip %>" href="<%- href %>"><% if (p.image) { %><img src="<%- rel(p.image) %>" alt="<%= p.title %>"><% } else { %><span><%= initials %></span><% } %></a>
+<% } %>
+<% // icon bubbles: [icon file number, hover text, link]  (1 = wind turbine, 2 = network, 3 = screen)
+for (const [i, t, href] of [
+  [1, "Research: Energy Systems Modeling", "research/index.qmd"],
+  [2, "Research: Methods & Algorithms", "research/index.qmd"],
+  [3, "Policy & Industry Engagement", "engagement.qmd"]]) { %>
+<a class="bubble icon-bubble" data-level="icon" data-tip="<%= t %>" aria-label="<%= t %>" href="<%- href %>" style="background-image: url(images/logo/ropes_icon<%= i %>.svg)"></a>
+<% } %>
+</div>

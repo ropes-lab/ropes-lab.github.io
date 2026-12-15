@@ -1,0 +1,117 @@
+# One entry per person. Order here = order on the Team page.
+#   status: pi | current | alumni | alumni-other
+#           pi           = Robert (own section on Team, center of the landing-page cloud)
+#           alumni       = graduate alumni (one row each)
+#           alumni-other = undergraduate & visiting alumni (compact list; put major/affiliation in role)
+#   level:  pi | postdoc | phd | ms | ra | undergrad
+#           sets the group on the Team page (phd = PhD Students, everyone else =
+#           Student Researchers) and the bubble
+#           size + hover label on the landing page
+#   image:  optional, e.g. photos/jane.jpg (square works best); initials shown otherwise
+#   path:   optional personal website
+#   note:   optional short line (e.g. "co-advised with …", or "now at …" for alumni)
+
+- title: "Robert Mieth"
+  role: "Principal Investigator"
+  status: pi
+  level: pi
+  image: photos/robert.jpg
+  path: robert.qmd
+
+# --- PhD students ---
+- title: "Mehrnoush Ghazanfariharandi"
+  role: "PhD student"
+  status: current
+  level: phd
+  image: photos/mehrnoush.jpg
+  note: "since Fall 2023"
+
+- title: "Gejia Zhang"
+  role: "PhD student"
+  status: current
+  level: phd
+  image: photos/gejia.jpg
+  note: "since Spring 2024"
+
+- title: "Daniel Moore"
+  role: "PhD student"
+  status: current
+  level: phd
+  image: photos/daniel.jpg
+  note: "since Fall 2024"
+
+- title: "Tarun Reddy Arasu"
+  role: "PhD student"
+  status: current
+  level: phd
+  image: photos/tarun.png
+  note: "since Spring 2026 · co-advised with Clinton Andrews"
+
+- title: "Jiarui Gao"
+  role: "PhD student"
+  status: current
+  level: phd
+  image: photos/jiarui.jpg
+  note: "since Fall 2026"
+
+# --- MS students ---
+- title: "Evan Karolewski"
+  role: "MS student (thesis)"
+  status: current
+  level: ms
+  note: "since Summer 2026"
+
+# --- Undergraduate researchers ---
+- title: "Terence Ahn"
+  role: "Undergraduate researcher (ECE)"
+  status: current
+  level: undergrad
+  image: photos/terence.jpg
+
+- title: "Sonakshi Sharma"
+  role: "Undergraduate researcher (CS)"
+  status: current
+  level: undergrad
+  image: photos/sonakshi.jpg
+
+- title: "Pranav Tikkawar"
+  role: "Undergraduate researcher (CS)"
+  status: current
+  level: undergrad
+  image: photos/pranav.png
+
+# --- Graduate alumni ---
+- title: "Jameson Woodell"
+  role: "Graduate alum"
+  status: alumni
+  note: "now Senior Systems Engineer at Raytheon"
+
+- title: "Thomas Mortimer"
+  role: "Graduate alum"
+  status: alumni
+  note: "now at Hyphon Infrastructure"
+
+# --- Undergraduate & visiting alumni ---
+- title: "Jinyuan Ouyang"
+  role: "Visitor, Cornell"
+  status: alumni-other
+
+- title: "Ger Celestine"
+  role: "ECE"
+  status: alumni-other
+
+- title: "Karoline de Stefano"
+  role: "MS"
+  status: alumni-other
+
+- title: "Vaibhavi Borra"
+  role: "ISE"
+  status: alumni-other
+
+- title: "Isabella Iaia"
+  role: "ECE"
+  status: alumni-other
+
+- title: "Tanusri Ramakrishnan"
+  role: "ECE"
+  status: alumni-other

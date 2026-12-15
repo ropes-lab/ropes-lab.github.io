@@ -1,0 +1,35 @@
+---
+title: "Policy & Industry Engagement"
+listing:
+  - id: related
+    contents: research/projects
+    template: _templates/card.ejs
+    template-params:
+      area: [policy, industry]  # cards tagged policy and/or industry
+      base: "research/"
+    sort: "order"
+    fields: [title, description, image, icon, areas, papers, link, page, order, highlight]
+---
+
+<!-- Draft from the lab's current projects and news. Edit freely; add partners as bullet points. -->
+
+Power systems are shaped as much by regulators, utilities, and market operators as by engineering.
+We work with these stakeholders so that our models and tools address the questions they actually face and so that new research can inform real decisions.
+
+<!-- Partner logos: files in images/partners/; add another <a> line to add a logo. -->
+```{=html}
+<div class="partner-logos">
+<a href="https://www.nj.gov/bpu/" title="New Jersey Board of Public Utilities"><img src="images/partners/njbpu.png" alt="New Jersey Board of Public Utilities" class="seal"></a>
+<a href="https://www.njeda.gov/" title="New Jersey Economic Development Authority"><img src="images/partners/njeda.png" alt="New Jersey Economic Development Authority" class="njeda"></a>
+<a href="https://njclimateresourcecenter.rutgers.edu/" title="New Jersey Climate Change Resource Center"><img src="images/partners/njccrc.png" alt="New Jersey Climate Change Resource Center"></a>
+<a href="https://rcei.rutgers.edu/" title="Rutgers Climate and Energy Institute"><img src="images/partners/rcei.png" alt="Rutgers Climate and Energy Institute"></a>
+</div>
+```
+
+- **New Jersey Board of Public Utilities.** We work closely with NJBPU to advance the assessment and integration of advanced transmission technologies, on data for the coordinated grid integration of offshore wind (with NJEDA), and on modeling the flexibility of distributed energy resources for planning and market integration.
+- **NJ Climate Change Resource Center.** Together with RCEI, the Center supports our open, resiliency-focused grid model for New Jersey and PJM to inform climate-aware energy policy and planning.
+
+## Related research
+
+::: {#related}
+:::

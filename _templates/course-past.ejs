@@ -1,0 +1,5 @@
+<ul class="course-past">
+<% for (const c of items.filter(c => c.past_terms)) { %>
+<li><%= c.past_code || c.code %> – <%= c.title %><% if (c.past_link) { %> <a href="<%- c.past_link.url %>">(<%= c.past_link.text %>)</a><% } %> <span class="term"><%= c.past_terms %></span></li>
+<% } %>
+</ul>

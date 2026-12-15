@@ -1,0 +1,19 @@
+---
+title: "Optimization under uncertainty"
+description: "Developing algorithms for decision-making under complex uncertainty, with particular attention to rare events, reliability, and computational scalability."
+areas: [methods]
+icon: icons/opt_uncert.svg       # small logo next to the title (optional)
+order: 3
+image: false
+page: false
+papers:
+  - text: "Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation"
+    arxiv: "2604.14410"
+  - text: "Managing Risk using Rolling Forecasts in Energy-Limited and Stochastic Energy Systems"
+    arxiv: "2407.13626"
+  - text: "Towards Reliability-Aware Active Distribution System Operations: A Sequential Convex Programming Approach"
+    arxiv: "2410.14011"
+    doi: "10.1007/s11081-025-09980-1"
+  - text: "Reliability-Aware Control of Distributed Energy Resources using Multi-Source Data Models"
+    arxiv: "2510.21062"
+---
