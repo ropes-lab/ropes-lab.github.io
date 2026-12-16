@@ -20,8 +20,8 @@ include-after-body: _assets/bubbles.html
 
 ::: {.hero .column-page-right}
 ::: {}
-We develop computational tools and mathematical methods for modern power and energy systems.
-Our research addresses challenges related to decision-making under uncertainty, deep decarbonization, electricity markets, and the reliability and affordability of electric energy supply.
+We investigate fundamental questions about the design, operation, and evolution of modern power and energy systems. 
+Our research combines quantitative analysis with the development of mathematical methods and computational tools to address challenges related to decision-making under uncertainty, deep decarbonization, electricity markets, and the reliability and affordability of electric energy supply.
 We aim for work that is mathematically rigorous and useful to the people who build, operate, and regulate infrastructure.
 
 ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**nergy **S**ystems) is part of the Department of [Industrial and Systems Engineering at Rutgers University–New Brunswick](https://ise.rutgers.edu).

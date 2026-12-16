@@ -25,14 +25,25 @@ listing:
 :::
 
 
-The goal of our research is to **develop the mathematical models and computational tools that help create cleaner, more reliable, and more affordable power and energy systems**, even as these systems grow more complex. 
+The goal of our research is to **advance our understanding of power and energy systems and identify pathways toward cleaner, more reliable, and more affordable electricity supply**, even as these systems grow more complex.
+A central paradigm of our research is the recognition that power systems are a combination of physical infrastructure (wires, generators, transformers, solar panels, etc.) *and* institutions (markets, regulatory frameworks, business models, etc.).
+
+Power systems raise a wealth of scientific and engineering questions.
+They are overwhelmingly complex (consider that each grid connects millions of household outlets with thousands of supply resources), form the backbone of our economy (what doesn’t depend on electricity?), and are undergoing fundamental transformations.
+New technologies change how electricity is produced, consumed, and stored, while the increasing interdependence of electricity and other sectors of the economy changes what we require from the grid. At the same time, advances in computing, data science, and artificial intelligence create entirely new possibilities for how we study, model, plan, and operate these systems.
+
+Our research explores this intersection. We investigate the technological, economic, and institutional design of power and energy systems, with a particular focus on decision-making under uncertainty, deep decarbonization, electricity markets, and the reliability and affordability of electric energy supply. To this end, we develop mathematical methods and computational tools to study, plan, and operate increasingly complex power systems.
+
+
+
+<!-- The goal of our research is to **develop the mathematical models and computational tools that help create cleaner, more reliable, and more affordable power and energy systems**, even as these systems grow more complex. 
 A central paradigm of our research is the recognition that power systems are a combination of physical infrastructure (wires, generators, transformers, solar panels, etc.) *and* institutions (markets, regulatory frameworks, business models, etc.).
 
 New decision-support tools are needed for every aspect of current and future power systems.
 Notably, the power grid is overwhelmingly complex (consider that each outlet of each US home is technically connected through a continuous electrical connection), is the backbone of our economy (what doesn’t depend on electricity?), and is undergoing fundamental transformations. 
 New technologies completely change how electricity is produced, consumed, and stored, while the increasing interdependence of electricity and other sectors of the economy changes what we require from the grid. At the same time, advances in computing, data science, and artificial intelligence create entirely new possibilities for how we model, plan, and operate these systems.
 
-Our research explores this intersection. We develop new methods for decision-making in complex, stochastic, and large-scale power systems and use quantitative models to investigate their technological, economic, and institutional design.
+Our research explores this intersection. We develop new methods for decision-making in complex, stochastic, and large-scale power systems and use quantitative models to investigate their technological, economic, and institutional design. -->
 
 
 ## Research highlights
