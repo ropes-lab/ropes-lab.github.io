@@ -51,7 +51,10 @@ a:hover { text-decoration: underline; }
   gap: 2rem;
   align-items: center;
   margin-bottom: 1.4rem;
-  @media (max-width: 760px) { grid-template-columns: 1fr; }
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr;
+    .hero-cloud { order: -1; }   // on phones, show the bubbles above the text
+  }
 }
 
 // About Robert page (trestles layout): narrower photo column, and the page reaches into the
@@ -230,7 +233,16 @@ a:hover { text-decoration: underline; }
   display: grid;
   grid-template-columns: repeat(var(--n), minmax(0, 1fr));
   gap: 0.7rem;
-  @media (max-width: 480px) { grid-template-columns: 1fr; }
+  // phones: always two cards side by side, with tighter padding and smaller text so they fit
+  @media (max-width: 600px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    .area { padding: 0.65rem 0.6rem 0.5rem; border-radius: 10px; }
+    .area-title { font-size: 0.86rem; }
+    .area-text { font-size: 0.74rem; line-height: 1.35; hyphens: auto; }
+    .area-icon { max-height: 70px; }
+    .area-more { font-size: 0.72rem; }
+  }
 }
 .area {
   display: flex;
