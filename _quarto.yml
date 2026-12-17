@@ -6,6 +6,7 @@ website:
   title: "ROPES Lab"
   site-url: "https://ropes-lab.github.io"   # GitHub Pages address (repo: github.com/ropes-lab/ropes-lab.github.io)
   page-navigation: false
+  favicon: images/logo/favicon.png     # tab icon (192×192 PNG)
   navbar:
     logo: images/logo/ropes_logo.svg
     logo-alt: "ROPES Lab"
