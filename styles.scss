@@ -151,6 +151,7 @@ a:hover { text-decoration: underline; }
 // News: one continuous list, newest first. Date on the left in mono.
 .news { font-size: 0.93rem; }   // whole News block one step smaller
 .news ul { list-style: none; padding-left: 0; }
+.news-gap { font-style: italic; color: $text-muted; }   // the "quiet period" note in the News list
 .news li {
   position: relative;
   padding: 0.45rem 0 0.45rem 7.5rem;

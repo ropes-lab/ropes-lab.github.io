@@ -64,6 +64,7 @@ ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**ne
   - **🏆** Gejia received the 2026 Rutgers ISE Research Award. Congrats Gejia!
 - [Apr 2026]{.date} Our paper [Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation](https://arxiv.org/abs/2604.14410) has been accepted to the 2026 PowerUp Conference
 - [Feb 2026]{.date} **Funding:** ROPES lab received generous funding from RCEI and the [NJ Climate Change Resource Center](https://njclimateresourcecenter.rutgers.edu/projects/a-resiliency-focused-open-source-power-grid-model-for-new-jersey-and-pjm-to-improve-resilient-and-climate-aware-energy-policy-and-planning/) for regional resiliency-focused power grid modeling.
+- [2025]{.date} [Our news feed experienced an extended outage. No load was shed. We were just busy doing research.]{.news-gap}
 - [Nov 2024]{.date} Our paper [Managing Risk using Rolling Forecasts in Energy-Limited and Stochastic Energy Systems](https://arxiv.org/abs/2407.13626) has been published in the Proceedings of the [56th North American Power Symposium (NAPS 2024)](https://www.utep.edu/engineering/naps2024/).
 - [Nov 2024]{.date} Gejia presented work on distribution system reliability modeling at the [Rutgers Climate Symposium 2024](https://rcei.rutgers.edu/event/rutgers-climate-symposium-2024/).
 - [Nov 2024]{.date} Robert was happy to give an invited guest lecture on electricity pricing at the Bloustein School of Planning and Public Policy for the course Energy, Sustainability, and Policy.
