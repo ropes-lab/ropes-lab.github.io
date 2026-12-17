@@ -1,5 +1,6 @@
 ---
 title: "Policy & Industry Engagement"
+description-meta: "ROPES Lab works with regulators, utilities, and market operators in New Jersey and beyond to bring power systems research into real-world decisions."
 listing:
   - id: related
     contents: research/projects

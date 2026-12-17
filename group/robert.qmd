@@ -1,5 +1,6 @@
 ---
 title: "Robert Mieth"
+description-meta: "Robert Mieth is an Assistant Professor of Industrial and Systems Engineering at Rutgers University and PI of the ROPES Lab for power and energy systems research."
 subtitle: "Assistant Professor · Principal Investigator"
 image: photos/robert.jpg
 about:

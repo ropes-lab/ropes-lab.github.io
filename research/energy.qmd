@@ -1,5 +1,6 @@
 ---
 title: "Energy Systems Modeling"
+description-meta: "ROPES Lab builds engineering and economic models of power grids, electricity markets, and regulation for a grid with more renewables, flexibility, and electrification."
 listing:
   - id: highlights
     contents: projects

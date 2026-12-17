@@ -1,5 +1,6 @@
 ---
 title: "Opportunities"
+description-meta: "Join ROPES Lab at Rutgers: PhD, postdoc, MS, and undergraduate research opportunities in power and energy systems, optimization, machine learning, and AI."
 ---
 
 We are always interested in hearing from motivated people who enjoy working on

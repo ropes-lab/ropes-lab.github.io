@@ -1,5 +1,6 @@
 ---
 title: "Team"
+description-meta: "Meet the ROPES Lab team at Rutgers University: PhD students, research assistants, and alumni working on power and energy systems research."
 listing:
   - id: pi
     contents: people.yml

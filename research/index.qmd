@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description-meta: "Research at ROPES Lab (Rutgers): power system planning and operations under uncertainty, electricity markets, deep decarbonization, and grid reliability."
 listing:
   - id: areas
     contents: areas.yml

@@ -1,5 +1,6 @@
 ---
 title: "Methods & Algorithms"
+description-meta: "ROPES Lab develops optimization, statistical learning, and AI methods for decision-making in power systems with complex physics and high-dimensional uncertainty."
 listing:
   - id: highlights
     contents: projects

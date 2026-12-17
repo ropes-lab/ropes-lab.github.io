@@ -1,5 +1,6 @@
 ---
 title: "Education"
+description-meta: "Courses and teaching resources from ROPES Lab at Rutgers on power systems, electricity markets, and optimization, including Clean Energy Certificate courses."
 listing:
   - id: current-courses
     contents: courses.yml

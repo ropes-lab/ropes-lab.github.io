@@ -1,5 +1,6 @@
 ---
 title: "ROPES Lab"
+description-meta: "ROPES Lab at Rutgers University develops optimization, machine learning, and AI methods for reliable, affordable, and decarbonized power and energy systems."
 subtitle: "**PI**: [Robert Mieth](group/robert.qmd)"
 listing:
   - id: cloud
