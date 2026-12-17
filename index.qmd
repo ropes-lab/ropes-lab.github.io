@@ -48,6 +48,7 @@ ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**ne
   - Gejia gave a talk *Data Models and Optimization for Reliability Aware Power System Operations*
 - [Oct 2026]{.date} New preprint with Rutgers Collaborator Aziz Ezzat, led by Keyi Wang: [From Market Signals to Maintenance Decisions: Grid-Informed Maintenance Optimization in Offshore Wind Farms](https://arxiv.org/abs/2610.28167)
 - [Sep 2026]{.date}
+  - Robert gave a Rutgers ECE Colloquium talk on *Generative Models and First-order Methods for Power System Planning Under Uncertainty* [[slides](files/slides/2026-09_rutgers-ece-colloquium_mieth.pdf)]
   - Robert presented his paper [Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation](https://arxiv.org/abs/2604.14410) at the PowerUp Conference
   - Mehrnoush presented a poster on [Uncertainty-aware Power System Planning via Gradient Descent](https://arxiv.org/abs/2606.27602) at the PowerUp Conference and was selected to give a spotlight talk about the same topic at the [Energy Infrastructure Planning Under Uncertainty Workshop](https://pu26-uncertainty.github.io)
   - New preprint with Rutgers Collaborator Aziz Ezzat: [Strategic and Grid-Aware Maintenance Planning of Offshore Wind Farms](https://arxiv.org/abs/2609.00651)
