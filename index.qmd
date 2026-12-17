@@ -41,6 +41,7 @@ ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**ne
 <!-- Add new items at the top. Format:  - [Mon YYYY]{.date} One-line announcement. -->
 
 ::: {.news}
+- [Dec 2026]{.date} New paper [Actively Managed Carbon Provenance for Battery Energy Storage](https://arxiv.org/abs/2612.25833), led by Gejia, was accepted to the ACM International Conference on Future and Sustainable Energy Systems (ACM e-Energy 2027)
 - [Nov 2026]{.date} **ROPES @INFORMS Annual Meeting 2026**
   - Robert gave a talk *Generative Models and First-order Methods for Power System Planning Under Uncertainty*
   - Mehrnoush gave a talk *Uncertainty-Aware Power System Expansion Planning via Gradient Descent*
