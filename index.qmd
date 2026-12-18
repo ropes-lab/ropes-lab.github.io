@@ -54,11 +54,11 @@ ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**ne
   - Mehrnoush presented a poster on [Uncertainty-aware Power System Planning via Gradient Descent](https://arxiv.org/abs/2606.27602) at the PowerUp Conference and was selected to give a spotlight talk about the same topic at the [Energy Infrastructure Planning Under Uncertainty Workshop](https://pu26-uncertainty.github.io)
   - New preprint with Rutgers Collaborator Aziz Ezzat: [Strategic and Grid-Aware Maintenance Planning of Offshore Wind Farms](https://arxiv.org/abs/2609.00651)
 - [Aug 2026]{.date}
-  - Robert shared some insights on data center grid integration at the [NJ Energy Forum](http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/08/15876aad-e4b2-0ea6-b0da-56b098077519.jpg).
+  - Robert shared some insights on data center grid integration at the [NJ Energy Forum](images/news/2026-08_nj-energy-forum.jpg).
   - Robert contributed to the [ESIG Large Load Task Force report](https://www.esig.energy/working-groups/large-loads/) on the market integration of large electrical loads
 - [Jul 2026]{.date}
   - New preprint [Uncertainty-aware Power System Planning via Gradient Descent](https://arxiv.org/abs/2606.27602), led by Mehrnoush
-  - Robert gave a talk at IFORS 2026 on *Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation* [[slides](http://sites.rutgers.edu/ropes-lab/wp-content/uploads/sites/1053/2026/07/IFORS26_mieth_web.pdf)]
+  - Robert gave a talk at IFORS 2026 on *Integrated Investment and Policy Planning for Power Systems via Differentiable Scenario Generation* [[slides](files/slides/2026-07_ifors_mieth.pdf)]
   - New paper in collaboration with Christian von Hirschhausen at TU Berlin (Germany): [Options for Data Center Energy Supply in Europe](https://ieeexplore.ieee.org/abstract/document/11589711/), led by Björn Steigerwald
 - [Jun 2026]{.date} Jinyuan Ouyang joined the lab for a summer research internship.
 - [May 2026]{.date}
