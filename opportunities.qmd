@@ -6,6 +6,9 @@ description-meta: "Join ROPES Lab at Rutgers: PhD, postdoc, MS, and undergraduat
 We are always interested in hearing from motivated people who enjoy working on
 **power and energy systems** with tools from **optimization, machine learning, and AI**.
 
+ROPES Lab is based in the [**Department of Industrial and Systems Engineering (ISE)**](https://ise.rutgers.edu). 
+Robert is also Associate Graduate Faculty in the [**Department of Electrical and Computer Engineering (ECE)**](https://ece.rutgers.edu).
+
 ## Prospective PhD students
 
 <!-- Expectations meter: set level to none | low | moderate | good | high, and edit the text. -->
@@ -13,9 +16,11 @@ We are always interested in hearing from motivated people who enjoy working on
 [Management-of-expectations meter]{.label} Current chance of a funded PhD position for Fall 2027: []{.meter} **low**
 :::
 
-All PhD students are admitted through the
+All ISE PhD students are admitted through the
 [ISE graduate program](https://ise.rutgers.edu/admissions-graduate), so please
 always apply to the department and mention Prof. Robert Mieth in your statement.
+ECE students should apply to the [ECE graduate program](https://ece.rutgers.edu/admissions/graduate). 
+Note that Robert can only **co-advise** ECE PhD students, so a main ECE advisor will be needed.
 
 You are welcome to reach out to [Robert](group/robert.qmd) before applying to
 connect. A concise email that outlines your relevant experience and research
@@ -31,9 +36,9 @@ ideas.
 
 ## Undergraduate and MS students
 
-Research projects are occasionally available. Taking one of our
-[courses](education.qmd) is a good first step. If you are interested in
-research with the group, feel free to reach out to [Robert](group/robert.qmd).
+Research projects are occasionally available and we are always happy to supervise BS and MS theses.
+Taking one of our [courses](education.qmd) is a good first step. 
+If you are interested in research with the group, feel free to reach out to [Robert](group/robert.qmd).
 
 ## Visitors
 
