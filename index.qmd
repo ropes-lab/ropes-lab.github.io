@@ -43,6 +43,7 @@ ROPES Lab (**R**eliability, **O**peration, and **P**lanning of Power and **E**ne
 
 ::: {.news}
 - [Dec 2026]{.date}
+  - New preprint with Rutgers Collaborator Aziz Ezzat, led by Michael Galsim: [Machine Learning-Based Day-Ahead Renewable Curtailment Forecasting](https://arxiv.org/abs/2612.45550)
   - Robert has been named Associate Graduate Faculty in the Rutgers Department of Electrical and Computer Engineering (ECE)
   - New paper [Actively Managed Carbon Provenance for Battery Energy Storage](https://arxiv.org/abs/2612.25833), led by Gejia, was accepted to the ACM International Conference on Future and Sustainable Energy Systems (ACM e-Energy 2027)
 - [Nov 2026]{.date} **ROPES @INFORMS Annual Meeting 2026**
